@@ -1,0 +1,69 @@
+:root{
+  --msl-navy:#25265f;
+  --msl-navy-dark:#17183f;
+  --msl-ink:#15161d;
+  --msl-muted:#6b6d78;
+  --msl-line:#e6e7ec;
+  --msl-bg:#f6f7f9;
+  --msl-white:#fff;
+  --msl-radius:22px;
+  --msl-shadow:0 18px 50px rgba(20,22,50,.10);
+}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--msl-ink);background:#fff}
+::selection{background:var(--msl-navy);color:#fff}
+.msl-container{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.msl-nav{transition:.3s ease}
+.msl-nav.is-scrolled{background:rgba(255,255,255,.96);box-shadow:0 8px 30px rgba(10,12,30,.08);backdrop-filter:blur(16px)}
+.msl-logo-mark{width:112px;height:42px;object-fit:cover;border-radius:2px}
+.msl-hero{min-height:780px;background:
+linear-gradient(90deg,rgba(10,12,35,.92) 0%,rgba(17,19,53,.78) 43%,rgba(17,19,53,.18) 100%),
+url("https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=2200&q=88") center/cover}
+.msl-kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;font-weight:700}
+.msl-display{font-size:clamp(3rem,7vw,6.8rem);line-height:.94;letter-spacing:-.055em}
+.msl-h2{font-size:clamp(2.25rem,4.5vw,4.5rem);line-height:1;letter-spacing:-.045em}
+.msl-h3{font-size:clamp(1.5rem,2.5vw,2.1rem);line-height:1.08;letter-spacing:-.025em}
+.msl-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.35rem;border-radius:999px;font-size:.84rem;font-weight:750;transition:.25s ease}
+.msl-btn-primary{background:var(--msl-navy);color:#fff}
+.msl-btn-primary:hover{background:var(--msl-navy-dark);transform:translateY(-2px)}
+.msl-btn-light{background:#fff;color:var(--msl-navy)}
+.msl-btn-light:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+.msl-arrow{transition:transform .25s ease}
+.group:hover .msl-arrow{transform:translateX(5px)}
+.msl-card{border:1px solid var(--msl-line);border-radius:var(--msl-radius);background:#fff;overflow:hidden;transition:.35s ease}
+.msl-card:hover{transform:translateY(-7px);box-shadow:var(--msl-shadow)}
+.msl-image{overflow:hidden}
+.msl-image img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.msl-card:hover .msl-image img{transform:scale(1.055)}
+.msl-reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.msl-reveal.is-visible{opacity:1;transform:none}
+.msl-stat{border-top:1px solid rgba(255,255,255,.18)}
+.msl-grid-lines{background-image:linear-gradient(rgba(37,38,95,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(37,38,95,.06) 1px,transparent 1px);background-size:40px 40px}
+.msl-map{background:
+radial-gradient(circle at 20% 50%,rgba(255,255,255,.18) 0 2px,transparent 3px),
+radial-gradient(circle at 46% 36%,rgba(255,255,255,.18) 0 2px,transparent 3px),
+radial-gradient(circle at 74% 54%,rgba(255,255,255,.18) 0 2px,transparent 3px),
+linear-gradient(120deg,rgba(255,255,255,.03),rgba(255,255,255,.10))}
+.msl-input{width:100%;border:1px solid #dddfe6;border-radius:14px;padding:.95rem 1rem;outline:none;background:#fff;transition:.2s}
+.msl-input:focus{border-color:var(--msl-navy);box-shadow:0 0 0 4px rgba(37,38,95,.09)}
+.msl-menu-btn{display:none}
+.msl-mobile-panel{display:none}
+.msl-mobile-panel.open{display:block}
+.msl-service-hero{min-height:620px;background-size:cover;background-position:center}
+.msl-page-hero{min-height:520px;background:
+linear-gradient(90deg,rgba(15,16,45,.94),rgba(15,16,45,.64),rgba(15,16,45,.18)),
+url("https://images.unsplash.com/photo-1586528116493-da8b6f1e3a6d?auto=format&fit=crop&w=2200&q=88") center/cover}
+.msl-print-hero{min-height:620px;background:
+linear-gradient(90deg,rgba(20,21,63,.94),rgba(20,21,63,.62),rgba(20,21,63,.15)),
+url("https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=2200&q=88") center/cover}
+.msl-footer{background:#121330}
+@media (max-width:900px){
+  .msl-menu-btn{display:flex}
+  .msl-desktop-menu{display:none!important}
+  .msl-hero{min-height:700px}
+}
+@media (max-width:640px){
+  .msl-container{width:min(100% - 28px,1180px)}
+  .msl-hero{min-height:680px}
+  .msl-logo-mark{width:94px;height:36px}
+}
